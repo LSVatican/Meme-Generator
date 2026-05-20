@@ -1,18 +1,3 @@
-// Cek apakah sedang dibuka di dalam APK (kita beri identifier 'DausXD-Meme-APK')
-const isApp = navigator.userAgent.includes("DausXD-Meme-APK");
-
-if (!isApp && !localStorage.getItem("apk-downloaded")) {
-    const banner = document.createElement("div");
-    banner.innerHTML = `
-        <div id="apk-banner" style="position:fixed; bottom:0; width:100%; background:#ff2a74; padding:15px; text-align:center; z-index:9999;">
-            <span>Mau pengalaman lebih lancar? Unduh aplikasi kami!</span>
-            <a href="MemeGen.apk" onclick="localStorage.setItem('apk-downloaded', 'true')" style="margin-left:15px; color:white; font-weight:bold;">UNDUH APK</a>
-            <button onclick="document.getElementById('apk-banner').style.display='none'; location.reload();" style="margin-left:15px; background:none; border:none; cursor:pointer;">❌</button>
-        </div>
-    `;
-    document.body.appendChild(banner);
-}
-
 document.addEventListener("DOMContentLoaded", () => {
     
     // ==========================================
@@ -313,21 +298,6 @@ document.addEventListener("DOMContentLoaded", () => {
             downloadAnchor.href = dataUrl;
             downloadAnchor.download = `MemeGen_DausXD_${Date.now()}.jpg`;
             downloadAnchor.click();
-            
-            // Tambahkan tepat setelah baris: downloadAnchor.click();
-setTimeout(() => {
-    alert("Berhasil! Meme Anda telah disimpan ke galeri.");
-    // Atau gunakan Toast jika ingin tampilan lebih keren
-    showToast("Meme berhasil disimpan!");
-}, 1000);
-
-function showToast(msg) {
-    const toast = document.createElement("div");
-    toast.innerText = msg;
-    toast.style = "position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:#333; color:white; padding:10px 20px; border-radius:20px;";
-    document.body.appendChild(toast);
-    setTimeout(() => toast.remove(), 3000);
-}
 
             // Kembalikan status fokus aktif setelah unduhan selesai diproses
             if(activeTextTrack) activeTextTrack.classList.add("active");
