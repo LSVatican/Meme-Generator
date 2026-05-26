@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk - MemeGen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-auth-login">
+    <div class="auth-container">
+        <div class="auth-box">
+            <h2>Selamat Datang Kembali</h2>
+            <p class="auth-subtitle">Silakan login terlebih dahulu</p>
+            
+            <form id="form-login">
+                <div class="control-group">
+                    <label>Email</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="control-group">
+                    <label>Password</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <div class="control-group remember-me">
+                    <input type="checkbox" id="login-remember">
+                    <label for="login-remember">Ingat Saya (Remember Me)</label>
+                </div>
+                <button type="submit" class="btn-primary auth-btn">Masuk</button>
+            </form>
+            <p class="auth-footer">Belum punya akun? <a href="register.html">Daftar di sini</a></p>
+        </div>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

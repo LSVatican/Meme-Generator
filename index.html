@@ -10,12 +10,28 @@
 <body class="page-index">
 
     <header class="navbar">
-        <div class="logo">MemeGen <span class="brand-v">v2.0</span></div>
-        <div class="upload-btn-wrapper">
-            <button class="btn-upload">⚡ Unggah Gambar</button>
-            <input type="file" id="upload-pilih" accept="image/*">
+    <div class="logo">MemeGen <span class="brand-v">v2.0</span></div>
+    <div class="nav-auth-menu">
+        <a href="my-meme.html" class="btn-link">Meme Saya 🖼️</a>
+        <a href="profile.html" class="btn-link">Profil 👤</a>
+        <button id="btn-logout-trigger" class="btn-secondary">Keluar 🚪</button>
+    </div>
+    <div class="upload-btn-wrapper">
+        <button class="btn-upload">⚡ Unggah Gambar</button>
+        <input type="file" id="upload-pilih" accept="image/*">
+    </div>
+</header>
+
+<div id="modal-logout" class="modal hidden">
+    <div class="modal-content">
+        <h3>Konfirmasi Keluar</h3>
+        <p>Apakah Anda yakin ingin keluar dari akun?</p>
+        <div class="modal-actions">
+            <button id="btn-logout-confirm" class="btn-danger">Ya, Keluar</button>
+            <button onclick="tutupModal('modal-logout')" class="btn-neutral">Batal</button>
         </div>
-    </header>
+    </div>
+</div>
 
     <main class="container">
         <h2 class="section-title">Pilih Template Meme</h2>
